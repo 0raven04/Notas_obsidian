@@ -1,0 +1,17 @@
+{
+  "frames": [
+    {
+      "url": "https://notebooklm.google.com/notebook/898a9ffa-6bbd-428b-abf2-3c10d53ef118",
+      "displayName": "NotebookLM",
+      "icon": "book",
+      "hideOnMobile": true,
+      "addRibbonIcon": false,
+      "openInCenter": false,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "",
+      "customJs": ""
+    }
+  ],
+  "padding": 5
+}
